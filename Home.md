@@ -3,7 +3,7 @@
 - **Jerson Roni Chambi Cori**
 - **Jaime Elias Flores Quispe**
 - **Elvis Ronald Leyva Sardon**
-
+- **Brian Danilo Chite Quispe**
 ---
 
 # 🚀 Proyecto: Desarrollo de un Sistema de Conversión y Organización de Documentos Técnicos en Markdown con Estructuración Automática y Control de Versiones para los estudiantes en la facultad de Ingeniería de Sistemas
